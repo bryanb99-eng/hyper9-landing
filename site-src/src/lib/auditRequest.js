@@ -1,6 +1,9 @@
 export const RECIPIENT = "bryan@hyper9media.com";
-export const FORM_ACTION = `https://formsubmit.co/${RECIPIENT}`;
-export const FORM_VERSION = "2026-12-29-audit-v1";
+// Web3Forms emails submissions to RECIPIENT. The access key is a public form ID, not a secret.
+export const FORM_ACTION = "https://api.web3forms.com/submit";
+export const ACCESS_KEY = "6fc5267d-d5c7-4450-b7da-8b015db71414";
+export const SEND_TIMEOUT_MS = 20000;
+export const FORM_VERSION = "2026-12-30-audit-v2";
 
 // Same wording as contact.html. Do not edit without checking the 10DLC registration.
 export const SMS_CONSENT =
@@ -17,10 +20,10 @@ export function phoneError({ phone, smsConsent }) {
 
 export function buildPayload(form, now = new Date()) {
   return {
-    _subject: "Hyper9 website audit request",
-    _template: "table",
-    _captcha: "false",
-    _honey: form.website,
+    access_key: ACCESS_KEY,
+    subject: "Hyper9 website audit request",
+    from_name: "Hyper9 website",
+    ...(form.website ? { botcheck: true } : {}),
     name: form.name.trim(),
     company: form.company.trim(),
     email: form.email.trim(),
@@ -38,8 +41,9 @@ export function buildPayload(form, now = new Date()) {
 
 // Resolves only when the delivery service confirms it accepted the request.
 export async function sendAuditRequest(form, fetchFn = fetch) {
-  const res = await fetchFn(`https://formsubmit.co/ajax/${RECIPIENT}`, {
+  const res = await fetchFn(FORM_ACTION, {
     method: "POST",
+    signal: AbortSignal.timeout(SEND_TIMEOUT_MS),
     keepalive: true, // finish sending even if the visitor moves on
     headers: { "Content-Type": "application/json", Accept: "application/json" },
     body: JSON.stringify(buildPayload(form)),

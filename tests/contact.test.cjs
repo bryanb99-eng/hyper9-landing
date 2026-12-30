@@ -106,6 +106,6 @@ test('contact HTML has voluntary consent, working policy paths, and version', ()
   assert.match(html, /form_version/);
   assert.match(html, /Reply STOP to opt out or HELP for help/);
   assert.match(html, /Message and data rates may apply/);
-  assert.match(html, /action="https:\/\/formsubmit.co\/bryan@hyper9media.com" method="POST"/);
+  assert.match(html, /action="https:\/\/api\.web3forms\.com\/submit" method="POST"/);
   assert.doesNotMatch(html, /\bquick\b/i);
 });

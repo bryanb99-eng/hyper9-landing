@@ -31,16 +31,16 @@ python3 -m http.server 8000
 
 ## Audit form (homepage)
 
-Posts to FormSubmit from the page and shows "Request received" only after FormSubmit accepts it.
+Posts to Web3Forms from the page and shows "Request received" only after Web3Forms accepts it.
 Without JavaScript it falls back to a normal POST. Logic lives in `site-src/src/lib/auditRequest.js`.
 
 ## Contact form
 
-`contact.html` posts through FormSubmit to the business inbox displayed on the page.
+`contact.html` posts through Web3Forms to the business inbox displayed on the page.
 `contact.js` provides phone validation, duplicate-submit protection, and explicit
 yes/no SMS consent records. Submission uses a normal HTML POST, including without JavaScript.
 The delivery service redirects to `contact-received.html` after accepting the form.
-The recipient must be activated with FormSubmit before submissions are delivered.
+The Web3Forms account and recipient are bryan@hyper9media.com (free plan, 250 submissions a month).
 No automatic replies or SMS sends are configured by this form.
 
 The text-message checkbox must stay unchecked and optional. Keep its wording aligned

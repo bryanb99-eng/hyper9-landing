@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "@/lib/Link";
 import { Loader2 } from "lucide-react";
-import { FORM_ACTION, SMS_CONSENT, FORM_VERSION, phoneError, sendAuditRequest } from "@/lib/auditRequest";
+import { ACCESS_KEY, FORM_ACTION, SMS_CONSENT, FORM_VERSION, phoneError, sendAuditRequest } from "@/lib/auditRequest";
 import Reveal from "./Reveal";
 
 const TRADES = ["Hardscape", "Landscape", "Masonry", "Pool & Outdoor Living", "Other"];
@@ -39,7 +39,7 @@ export default function ContactSection() {
   const [error, setError] = useState("");
   const [slow, setSlow] = useState(false);
 
-  // The delivery service can take a minute or more: say so rather than look stuck.
+  // If the delivery service is slow, say so rather than look stuck.
   useEffect(() => {
     if (status !== "loading") {
       setSlow(false);
@@ -139,14 +139,14 @@ export default function ContactSection() {
               </div>
             ) : (
               <form onSubmit={onSubmit} action={FORM_ACTION} method="POST" className="space-y-4">
-                <input type="hidden" name="_subject" value="Hyper9 website audit request" />
-                <input type="hidden" name="_next" value="https://hyper9media.com/contact-received.html" />
-                <input type="hidden" name="_captcha" value="false" />
-                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="access_key" value={ACCESS_KEY} />
+                <input type="hidden" name="subject" value="Hyper9 website audit request" />
+                <input type="hidden" name="from_name" value="Hyper9 website" />
+                <input type="hidden" name="redirect" value="https://hyper9media.com/contact-received.html" />
                 <input type="hidden" name="form_version" value={FORM_VERSION} />
                 <div className="hidden" aria-hidden="true">
                   <label htmlFor="website">Leave this field empty</label>
-                  <input id="website" name="_honey" tabIndex={-1} autoComplete="off" value={form.website} onChange={set("website")} />
+                  <input id="website" name="botcheck" tabIndex={-1} autoComplete="off" value={form.website} onChange={set("website")} />
                 </div>
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div>
@@ -273,7 +273,7 @@ export default function ContactSection() {
 
                 {slow && (
                   <p role="status" className="text-[13px] leading-relaxed text-white/70">
-                    Still sending. This can take a minute or two, so please keep this page open. In a hurry? Email{" "}
+                    Still sending. Please keep this page open. In a hurry? Email{" "}
                     <a href="mailto:bryan@hyper9media.com" className="text-white underline underline-offset-4">
                       bryan@hyper9media.com
                     </a>

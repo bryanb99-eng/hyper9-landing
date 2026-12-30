@@ -14,7 +14,7 @@ const SECTIONS = [
       "- Your name, company name, email address and phone number.",
       "- Your trade and the business bottleneck you select.",
       "- Any message or detail you choose to share.",
-      "Audit requests and contact messages are delivered to our business email inbox through FormSubmit, a form delivery service. Please do not submit account numbers or sensitive financial information through our forms.",
+      "Audit requests and contact messages are delivered to our business email inbox through Web3Forms, a form delivery service that also stores a copy for up to three years. Please do not submit account numbers or sensitive financial information through our forms.",
       "If you engage us, we may also receive business information you give us to build your systems, such as pricing rules, service areas and access to your business accounts.",
     ],
   },
