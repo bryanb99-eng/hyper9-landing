@@ -1,6 +1,18 @@
 # Hyper9 Media website
 
-Static HTML on GitHub Pages. No package installation, build step, or application secrets are required.
+Static HTML on GitHub Pages, served from the root of `main`. No application secrets are required.
+
+The homepage, privacy and terms pages are built from `site-src/` (React, Vite). Never edit
+`index.html`, `privacy*.html`, `terms*.html` or `assets/site/` by hand. To change them:
+
+```sh
+cd site-src
+npm ci && npm run build
+rm -rf ../assets/site && cp -r dist/. ..
+```
+
+`contact.html`, `contact-received.html`, `thank-you.html` and `book.html` are plain files.
+`/privacy-policy` and `/terms-of-service` are the addresses on file for SMS registration: keep them live.
 
 ## Checks
 
@@ -16,6 +28,11 @@ For a local preview:
 ```sh
 python3 -m http.server 8000
 ```
+
+## Audit form (homepage)
+
+Posts to FormSubmit from the page and shows "Request received" only after FormSubmit accepts it.
+Without JavaScript it falls back to a normal POST. Logic lives in `site-src/src/lib/auditRequest.js`.
 
 ## Contact form
 
