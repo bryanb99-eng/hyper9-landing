@@ -49,7 +49,7 @@ export default function WhySection() {
             index="04"
             label="Why hardscape first"
             title={<>We started where the need is loudest.</>}
-            intro="Hyper9 Media is an AI automation agency. We're opening with hardscape contractors because the gap between how good the work is and how well the business runs is widest here."
+            intro="Hyper9 Media is an AI-powered customer acquisition agency. We're opening with hardscape contractors because the gap between how good the work is and how well the business runs is widest here."
           />
           <dl className="mt-10 space-y-6">
             {POINTS.map((p) => (
