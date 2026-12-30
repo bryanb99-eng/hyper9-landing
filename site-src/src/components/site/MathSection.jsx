@@ -45,7 +45,7 @@ export default function MathSection() {
             index="05"
             label="The math"
             title={<>A missed quote is a paid job for someone else.</>}
-            intro="You don't need more leads. You need to stop losing the ones already calling. Move the sliders to your own numbers."
+            intro="Before you pay for more leads, stop losing the ones already calling. Move the sliders to your own numbers."
           />
           <p className="mt-8 max-w-md text-sm leading-relaxed text-white/40">
             The number on the right is what slow follow-up costs at your volume — and what recovering even part

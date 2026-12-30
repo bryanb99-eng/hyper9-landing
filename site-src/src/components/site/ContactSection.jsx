@@ -6,17 +6,17 @@ import Reveal from "./Reveal";
 
 const TRADES = ["Hardscape", "Landscape", "Masonry", "Pool & Outdoor Living", "Other"];
 const BOTTLENECKS = [
-  "Missed calls & slow follow-up",
-  "Estimates take too long",
-  "Job photos & documentation",
-  "Invoicing & collections",
-  "Scheduling & crew updates",
+  "Missed calls",
+  "Slow follow-up",
+  "Homeowners who aren't serious",
+  "Quotes that go quiet",
+  "Not enough inquiries",
   "Not sure yet",
 ];
 
 const NEXT = [
   { k: "Within one business day", v: "We reply to confirm a 30-minute slot." },
-  { k: "On the call", v: "We map where your hours go and what it would take to get them back." },
+  { k: "On the call", v: "We walk through what happens when a homeowner contacts you, and where you lose them." },
   { k: "After", v: "You get the plan in writing. Hire us or run it yourself." },
 ];
 
@@ -82,16 +82,16 @@ export default function ContactSection() {
           <div className="flex items-center gap-3">
             <span className="font-mono text-[11px] tracking-[0.2em] text-primary">07</span>
             <span className="h-px w-8 bg-white/20" aria-hidden="true" />
-            <span className="label-mono">Project intake</span>
+            <span className="label-mono">Free review</span>
           </div>
           <h2 className="mt-6 text-[clamp(2rem,4.6vw,3.6rem)] font-medium uppercase text-white">
-            Book your
+            Find your
             <br />
-            automation audit.
+            missed jobs.
           </h2>
           <p className="mt-5 max-w-md text-[15px] leading-relaxed text-white/55">
-            Free, 30 minutes, no pitch deck. Bring your busiest week and we'll show you exactly which hours are
-            recoverable.
+            Free, 30 minutes, no pitch deck. Tell us how homeowners reach you today and we'll show you where
+            jobs are slipping away.
           </p>
 
           <dl className="mt-10 space-y-6 border-t border-white/10 pt-8">
@@ -114,7 +114,7 @@ export default function ContactSection() {
                 <h3 className="mt-6 font-heading text-2xl font-medium uppercase text-white">Request received</h3>
                 <p className="mt-3 max-w-sm text-[14.5px] leading-relaxed text-white/50">
                   Thanks{form.name ? `, ${form.name.split(" ")[0]}` : ""}. We'll be in touch within one business
-                  day to lock in your audit.
+                  day to lock in your review.
                 </p>
                 <button
                   type="button"
@@ -224,7 +224,7 @@ export default function ContactSection() {
                     </select>
                   </div>
                   <div>
-                    <label htmlFor="bottleneck" className="label-mono">Biggest time drain</label>
+                    <label htmlFor="bottleneck" className="label-mono">Where do you lose jobs?</label>
                     <select
                       id="bottleneck"
                       name="bottleneck"
@@ -251,7 +251,7 @@ export default function ContactSection() {
                     value={form.message}
                     onChange={set("message")}
                     className="mt-2 w-full resize-none border border-white/15 bg-white/[0.03] px-4 py-3 text-[14px] text-white placeholder:text-white/30 transition-colors focus:border-primary/70 focus:outline-none"
-                    placeholder="What does a normal week look like?"
+                    placeholder="How do homeowners reach you today?"
                   />
                 </div>
 
@@ -293,12 +293,12 @@ export default function ContactSection() {
                       <Loader2 className="h-4 w-4 animate-spin" /> Sending
                     </>
                   ) : (
-                    "Request the audit"
+                    "Find my missed jobs"
                   )}
                 </button>
 
                 <p className="text-[11.5px] leading-relaxed text-white/30">
-                  We use this to prepare your audit and reply. No lists, no spam. See our{" "}
+                  We use this to prepare your review and reply. No lists, no spam. See our{" "}
                   <Link to="/privacy" className="text-white/50 underline underline-offset-4 hover:text-white">
                     Privacy Policy
                   </Link>{" "}

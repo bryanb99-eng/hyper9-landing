@@ -4,21 +4,21 @@ import SectionHeading from "./SectionHeading";
 const STEPS = [
   {
     n: "01",
-    title: "The audit",
+    title: "The review",
     time: "30 minutes",
-    body: "We map where the hours actually go — intake, estimates, photos, invoices, follow-up. You leave with the list whether you work with us or not.",
+    body: "We follow one homeowner from first call to signed quote and mark every spot you could lose them. You keep the list whether you hire us or not.",
   },
   {
     n: "02",
-    title: "The build",
+    title: "The setup",
     time: "2–3 weeks",
-    body: "We connect the tools you already use and build the flows around your pricing and your process. Everything is tested on real jobs before it goes live.",
+    body: "We set up the answering, the questions and the booking around your services, your area and your job minimum. We test it before a homeowner ever talks to it.",
   },
   {
     n: "03",
-    title: "The run",
+    title: "The bookings",
     time: "Ongoing",
-    body: "The system answers, drafts, files and follows up. You approve, you send, you build. We tune it as your season and your services change.",
+    body: "Homeowners who fit land on your calendar. You run the consult and close the job. We keep tuning it as your season and services change.",
   },
 ];
 
@@ -32,7 +32,7 @@ export default function ProcessSection() {
             index="03"
             label="The process"
             title={<>Three steps. No disruption.</>}
-            intro="You keep running crews. We do the wiring in the background and hand you something that already works."
+            intro="You keep running crews. We set it up in the background and hand you something that already works."
           />
         </Reveal>
 
@@ -61,7 +61,7 @@ export default function ProcessSection() {
             <p className="text-sm text-white/60">
               <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-primary">What we need</span>
               <span className="mt-2 block">
-                Your pricing rules, your calendar, and one decision maker on the call.
+                Your job minimum, your service area, your calendar, and one decision maker on the call.
               </span>
             </p>
             <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/30">

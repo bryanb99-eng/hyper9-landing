@@ -82,7 +82,7 @@ const HERO_CSS = `
 
 const SPECS = [
   { k: "Lead response goal", v: "Under 60 sec" },
-  { k: "Quote turnaround goal", v: "Same day" },
+  { k: "Serious homeowners", v: "On your calendar" },
 ];
 
 export default function RisingTileHero() {
@@ -170,7 +170,7 @@ export default function RisingTileHero() {
             <p className="tagline">AI-powered customer acquisition for hardscape contractors. Built for crews, not conference rooms.</p>
             <p className={`status${status ? " on" : ""}`} aria-live="off">
               <span className="dot" />
-              <span>{status ? `Zone ${status} · automated` : "System standby"}</span>
+              <span>{status ? `Zone ${status} · online` : "System standby"}</span>
             </p>
           </div>
           <dl className="hero-block specs">
@@ -190,7 +190,7 @@ export default function RisingTileHero() {
             <span>answers first.</span>
           </h1>
           <Link to="/" hash="contact" className="hero-block cta">
-            Book your automation audit
+            Find my missed jobs
           </Link>
         </div>
       </div>

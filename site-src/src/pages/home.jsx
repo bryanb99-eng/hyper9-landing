@@ -11,7 +11,7 @@ import ContactSection from "@/components/site/ContactSection";
 export const head = {
   title: "Hyper9 Media — AI-Powered Customer Acquisition for Hardscape Contractors",
   description:
-    "Hyper9 Media is an AI-powered customer acquisition agency for hardscape contractors: instant lead response, same-day estimates, organized job photos and invoices that send themselves. Reclaim the foundation of your time.",
+    "Hyper9 Media is an AI-powered customer acquisition agency for hardscape contractors. We answer your inquiries, qualify homeowners and book design consults on your calendar.",
 };
 
 export default function Home() {

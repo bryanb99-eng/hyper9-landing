@@ -69,8 +69,10 @@ test("homepage carries the customer acquisition label", () => {
   assert.match(html, /AI-powered customer acquisition for hardscape contractors\. Built for crews/);
   assert.match(html, /Hyper9 Media is an AI-powered customer acquisition agency\./);
   assert.doesNotMatch(html, /Hyper9 Media is an AI automation agency/);
-  assert.match(html, /<meta name="description" content="Hyper9 Media is an AI-powered customer acquisition agency for hardscape contractors:/);
-  assert.match(html, /<meta property="og:description" content="Hyper9 Media is an AI-powered customer acquisition agency for hardscape contractors:/);
-  assert.match(html, /AI-powered customer acquisition for hardscape contractors\. We build the systems/);
+  assert.match(html, /<meta name="description" content="Hyper9 Media is an AI-powered customer acquisition agency for hardscape contractors\. We answer your inquiries/);
+  assert.match(html, /<meta property="og:description" content="Hyper9 Media is an AI-powered customer acquisition agency for hardscape contractors\. We answer your inquiries/);
+  assert.match(html, /AI-powered customer acquisition for hardscape contractors\. We answer your inquiries/);
   assert.doesNotMatch(html, /AI automation for hardscape contractors/);
+  assert.doesNotMatch(html, /automation audit|free audit|run the office|Invoice & Payment/i);
+  assert.match(html, /Find my missed jobs/);
 });

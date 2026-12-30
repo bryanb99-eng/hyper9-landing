@@ -5,7 +5,7 @@ import Logo from "./Logo";
 
 const LINKS = [
   { label: "The problem", hash: "problem" },
-  { label: "Automations", hash: "automations" },
+  { label: "What we do", hash: "automations" },
   { label: "How it works", hash: "process" },
   { label: "FAQ", hash: "faq" },
 ];
@@ -56,7 +56,7 @@ export default function Nav() {
             hash="contact"
             className="hidden h-11 items-center gap-2 bg-primary px-6 font-heading text-[13px] font-semibold uppercase tracking-[0.12em] text-[#0A0A0A] transition-colors hover:bg-white sm:inline-flex"
           >
-            Book a free audit
+            Find my missed jobs
           </Link>
           <button
             type="button"
@@ -90,7 +90,7 @@ export default function Nav() {
               onClick={() => setOpen(false)}
               className="mt-6 inline-flex h-14 items-center justify-center bg-primary font-heading text-sm font-semibold uppercase tracking-[0.14em] text-[#0A0A0A]"
             >
-              Book a free audit
+              Find my missed jobs
             </Link>
           </nav>
         </div>

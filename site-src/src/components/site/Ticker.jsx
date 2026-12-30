@@ -1,12 +1,12 @@
 const ITEMS = [
-  "Lead response in under 60 seconds",
-  "Same-day estimates",
-  "Site photos filed by job",
-  "Invoices sent on close",
-  "Review requests on autopilot",
-  "Crew schedule sync",
-  "Follow-ups that never forget",
-  "Quote pipeline in one view",
+  "Every call and form answered",
+  "Lead response goal: under 60 seconds",
+  "Homeowners qualified before you drive",
+  "Design consults on your calendar",
+  "Quote follow-up that never forgets",
+  "Reminders before every visit",
+  "Reviews asked for after every job",
+  "Every inquiry in one view",
 ];
 
 export default function Ticker() {
