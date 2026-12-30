@@ -62,3 +62,11 @@ test('success only after the delivery service accepts', async () => {
   await assert.rejects(sendAuditRequest(form, reply(true, 'false')));
   await assert.rejects(sendAuditRequest(form, reply(false, 'true')));
 });
+
+test("homepage carries the customer acquisition label", () => {
+  const html = require("node:fs").readFileSync(require("node:path").join(__dirname, "..", "index.html"), "utf8");
+  assert.match(html, /<title>Hyper9 Media — AI-Powered Customer Acquisition for Hardscape Contractors<\/title>/);
+  assert.match(html, /AI-powered customer acquisition for hardscape contractors\. Built for crews/);
+  assert.match(html, /Hyper9 Media is an AI-powered customer acquisition agency\./);
+  assert.doesNotMatch(html, /Hyper9 Media is an AI automation agency/);
+});

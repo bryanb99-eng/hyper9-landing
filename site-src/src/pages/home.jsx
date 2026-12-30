@@ -9,7 +9,7 @@ import FaqSection from "@/components/site/FaqSection";
 import ContactSection from "@/components/site/ContactSection";
 
 export const head = {
-  title: "Hyper9 Media — AI Automation for Hardscape Contractors",
+  title: "Hyper9 Media — AI-Powered Customer Acquisition for Hardscape Contractors",
   description:
     "Hyper9 Media builds AI automation for hardscape contractors: instant lead response, same-day estimates, organized job photos and invoices that send themselves. Reclaim the foundation of your time.",
 };

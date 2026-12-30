@@ -167,7 +167,7 @@ export default function RisingTileHero() {
         <div className="hero-top">
           <div className="hero-block">
             <p className="eyebrow">Hyper9 Media</p>
-            <p className="tagline">AI automation for hardscape contractors. Built for crews, not conference rooms.</p>
+            <p className="tagline">AI-powered customer acquisition for hardscape contractors. Built for crews, not conference rooms.</p>
             <p className={`status${status ? " on" : ""}`} aria-live="off">
               <span className="dot" />
               <span>{status ? `Zone ${status} · automated` : "System standby"}</span>
