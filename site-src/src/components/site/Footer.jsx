@@ -8,7 +8,7 @@ export default function Footer() {
         <div>
           <Logo className="footer-brand" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed text-white/50">
-            AI automation for hardscape contractors. We build the systems that answer the phone, price the job and
+            AI-powered customer acquisition for hardscape contractors. We build the systems that answer the phone, price the job and
             send the invoice, so you can stay on site.
           </p>
           <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.24em] text-white/30">
