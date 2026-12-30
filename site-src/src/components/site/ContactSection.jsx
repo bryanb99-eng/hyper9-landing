@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "@/lib/Link";
 import { Loader2 } from "lucide-react";
 import { FORM_ACTION, SMS_CONSENT, FORM_VERSION, phoneError, sendAuditRequest } from "@/lib/auditRequest";
@@ -37,6 +37,17 @@ export default function ContactSection() {
   });
   const [status, setStatus] = useState("idle");
   const [error, setError] = useState("");
+  const [slow, setSlow] = useState(false);
+
+  // The delivery service can take a minute or more: say so rather than look stuck.
+  useEffect(() => {
+    if (status !== "loading") {
+      setSlow(false);
+      return undefined;
+    }
+    const timer = setTimeout(() => setSlow(true), 4000);
+    return () => clearTimeout(timer);
+  }, [status]);
 
   const set = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
 
@@ -259,6 +270,16 @@ export default function ContactSection() {
                     {SMS_CONSENT}
                   </span>
                 </label>
+
+                {slow && (
+                  <p role="status" className="text-[13px] leading-relaxed text-white/70">
+                    Still sending. This can take a minute or two, so please keep this page open. In a hurry? Email{" "}
+                    <a href="mailto:bryan@hyper9media.com" className="text-white underline underline-offset-4">
+                      bryan@hyper9media.com
+                    </a>
+                    .
+                  </p>
+                )}
 
                 {error && <p role="alert" className="text-[13px] text-primary">{error}</p>}
 

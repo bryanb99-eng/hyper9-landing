@@ -40,6 +40,7 @@ export function buildPayload(form, now = new Date()) {
 export async function sendAuditRequest(form, fetchFn = fetch) {
   const res = await fetchFn(`https://formsubmit.co/ajax/${RECIPIENT}`, {
     method: "POST",
+    keepalive: true, // finish sending even if the visitor moves on
     headers: { "Content-Type": "application/json", Accept: "application/json" },
     body: JSON.stringify(buildPayload(form)),
   });
