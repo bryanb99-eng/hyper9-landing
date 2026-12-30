@@ -5,27 +5,39 @@ import SectionHeading from "./SectionHeading";
 
 const ITEMS = [
   {
-    q: "Do I have to replace the software I already use?",
-    a: "No. We build around what's already working — your calendar, your accounting tool, your phone system, the spreadsheet you've had for six years. If something is genuinely costing you hours, we'll tell you on the audit, and that's a decision you make.",
+    q: "Do you bring me new leads, or work the ones I have?",
+    a: "We start with the homeowners already contacting you, because that's usually money you've already paid for. If you want more inquiries after that, ad campaigns are a separate step with their own budget, agreed with you first.",
   },
   {
-    q: "How long until it's actually running?",
-    a: "The audit takes 30 minutes. First automations are usually live within two to three weeks, tested on real jobs before they touch a customer. We deploy one system at a time so nothing breaks mid-season.",
-  },
-  {
-    q: "Will my customers know they're talking to a machine?",
+    q: "Will homeowners know they're talking to AI?",
     a: "Yes. The assistant says it's an AI assistant for your company. It answers, asks the right questions and books the visit. Anything that needs judgement goes straight to you.",
   },
   {
+    q: "What counts as a qualified homeowner?",
+    a: "You decide. We set it up around your services, your area, your job minimum and how soon they want to start. If they don't fit, they don't take a spot on your calendar.",
+  },
+  {
+    q: "How long until it's running?",
+    a: "The review takes 30 minutes. The first piece is usually live within two to three weeks. We add one piece at a time so nothing breaks mid-season.",
+  },
+  {
+    q: "Do I have to replace the software I already use?",
+    a: "No. We build around what's already working: your calendar, your phone system, the spreadsheet you've had for six years. If something is costing you jobs, we'll tell you, and it's your decision.",
+  },
+  {
     q: "What does it cost?",
-    a: "A fixed build fee for each system plus a monthly retainer to run and tune it. The exact number depends on how much we're automating, and you'll have it in writing after the audit — before anything is built.",
+    a: "A fixed setup fee plus a monthly retainer to run and tune it. The exact number depends on how much you need, and you'll have it in writing after the review, before anything is built.",
+  },
+  {
+    q: "Can you help with estimates, job photos and invoices too?",
+    a: "Yes, once your consults are getting booked. We start with the part that wins the job, then help with the paperwork behind it.",
   },
   {
     q: "I'm not a hardscape contractor. Can you still help?",
-    a: "We're starting with hardscape because that's where we can be genuinely useful fastest. If you're in an adjacent trade — landscape, masonry, outdoor living — tell us on the form and we'll be honest about whether we're the right fit.",
+    a: "Maybe. If you're in a nearby trade like landscape, masonry or outdoor living, tell us on the form and we'll be honest about whether we're the right fit.",
   },
   {
-    q: "Who owns the automations and the data?",
+    q: "Who owns the setup and the data?",
     a: "You do. The accounts stay in your name, the data stays in your tools, and the documentation is yours. If we part ways, everything keeps running or hands over cleanly.",
   },
 ];
@@ -39,7 +51,7 @@ export default function FaqSection() {
             index="06"
             label="Questions"
             title={<>Straight answers.</>}
-            intro="If something isn't here, ask it on the audit. We'd rather tell you no than sell you something that doesn't fit."
+            intro="If something isn't here, ask it on the call. We'd rather tell you no than sell you something that doesn't fit."
           />
           <Link
             to="/"

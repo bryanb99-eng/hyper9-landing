@@ -8,16 +8,16 @@ const SLAB =
 
 const POINTS = [
   {
-    k: "The work is physical",
-    v: "Stone, drainage, grade, weather. The variables are real, and so is the cost of a job that gets mispriced.",
+    k: "The jobs are big",
+    v: "A patio, a wall, an outdoor kitchen. Lose one and you don't make it up with a few small repairs.",
   },
   {
     k: "The phone never stops",
-    v: "Homeowners call three contractors in an hour. The one who answers first usually wins the job.",
+    v: "Homeowners call more than one contractor. If you're running a saw, you're not picking up.",
   },
   {
-    k: "The office is the leak",
-    v: "Every hour spent on voicemail, quotes and invoices is an hour you're not selling or building.",
+    k: "Your time is the limit",
+    v: "Every trip to someone who was never going to buy is a trip you didn't make to someone who was.",
   },
 ];
 
@@ -49,7 +49,7 @@ export default function WhySection() {
             index="04"
             label="Why hardscape first"
             title={<>We started where the need is loudest.</>}
-            intro="Hyper9 Media is an AI-powered customer acquisition agency. We're opening with hardscape contractors because the gap between how good the work is and how well the business runs is widest here."
+            intro="Hyper9 Media is an AI-powered customer acquisition agency. We're starting with hardscape contractors because one missed call here can be a whole backyard."
           />
           <dl className="mt-10 space-y-6">
             {POINTS.map((p) => (

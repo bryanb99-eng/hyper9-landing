@@ -23,8 +23,8 @@ const WALL =
 const CARDS = [
   {
     id: "A1",
-    title: "Instant Lead Intake",
-    body: "Answers every call, text and form fill in under a minute, qualifies the job by service area and scope, and books the site visit on your calendar.",
+    title: "Every Inquiry Answered",
+    body: "Calls, texts and form fills get an answer day or night, with a goal of under a minute. The homeowner hears from you while they're still thinking about the project.",
     replaces: "Voicemail tag",
     runs: "24 / 7",
     image: GRANITE,
@@ -32,35 +32,35 @@ const CARDS = [
   },
   {
     id: "A2",
-    title: "Estimate Engine",
-    body: "Turns your measurements and pricing rules into a clean, itemized quote. You review it, adjust it, and send it the same day instead of the same week.",
-    replaces: "Late-night spreadsheets",
-    runs: "On demand",
+    title: "Homeowners Qualified",
+    body: "It asks about the project, the budget, the timing and the address. You know who's serious before you spend an afternoon driving out there.",
+    replaces: "Wasted site visits",
+    runs: "Every inquiry",
     image: CONCRETE,
     alt: "Freshly finished dark concrete slab with red survey marks",
   },
   {
     id: "A3",
-    title: "Photo & Report Organizer",
-    body: "Your crew texts photos like they already do. They land filed by job, stage and client, ready to become a progress report or a proof-of-work record.",
-    replaces: "Camera-roll archaeology",
-    runs: "Every upload",
+    title: "Consults Booked",
+    body: "Homeowners who fit pick a time on your calendar and get a reminder before the visit. You show up already knowing what they want.",
+    replaces: "Days of phone tag",
+    runs: "On your schedule",
     image: PAVERS,
     alt: "Stacked limestone pavers floating in a dark studio void",
   },
   {
     id: "A4",
-    title: "Invoice & Payment Triggers",
-    body: "The invoice drafts itself when the job closes, with reminders that keep following up politely until the balance is paid.",
-    replaces: "Chasing payments",
-    runs: "On job close",
+    title: "Quotes Followed Up",
+    body: "A quote that goes quiet isn't always a no. We keep checking in politely until they say yes, no or not yet.",
+    replaces: "Hoping they call back",
+    runs: "Until they reply",
     image: STEEL,
     alt: "Macro of brushed steel with a red laser measurement line",
   },
   {
     id: "A5",
-    title: "Review & Referral Loop",
-    body: "Asks for the review at the exact right moment — while the patio is still fresh — and drafts the reply so your best work gets seen.",
+    title: "Reviews & Referrals",
+    body: "Asks for the review and the referral while the patio is still new, so a finished job helps bring in the next one.",
     replaces: "The awkward ask",
     runs: "After every job",
     image: WALL,
@@ -76,16 +76,16 @@ export default function AutomationSection() {
           <Reveal>
             <SectionHeading
               index="02"
-              label="The stack"
-              title={<>Five systems that run the office.</>}
-              intro="Built for the way hardscape work actually moves — a phone that never stops, a quote that has to be right, and a crew that needs to know where to be tomorrow."
+              label="What we do"
+              title={<>From first call to booked consult.</>}
+              intro="You already have homeowners reaching out. We help you answer them first, find out who's serious and get those people on your calendar."
             />
           </Reveal>
           <Reveal delay={0.1}>
             <div className="border-l border-white/15 pl-5 font-mono text-[10.5px] uppercase leading-relaxed tracking-[0.18em] text-white/35">
-              Deployed one at a time
+              Start with one piece
               <br />
-              or as a full stack
+              or run all five
             </div>
           </Reveal>
         </div>
@@ -138,18 +138,18 @@ export default function AutomationSection() {
                 aria-hidden="true"
               />
               <div className="relative">
-                <span className="font-mono text-[9.5px] uppercase tracking-[0.22em] text-primary">Custom build</span>
+                <span className="font-mono text-[9.5px] uppercase tracking-[0.22em] text-primary">Free review</span>
                 <h3 className="mt-5 text-[22px] font-medium uppercase leading-tight text-white">
-                  Your bottleneck
+                  Not sure where
                   <br />
-                  isn&apos;t on this list?
+                  jobs slip away?
                 </h3>
                 <p className="mt-4 text-[14px] leading-relaxed text-white/55">
-                  Bring it to the audit. If it eats hours every week, it can almost certainly be automated.
+                  Tell us what happens when a homeowner contacts you today. We'll show you where they drop off.
                 </p>
               </div>
               <span className="relative mt-8 inline-flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.2em] text-white">
-                Book the audit
+                Find my missed jobs
                 <ArrowUpRight className="h-4 w-4 text-primary transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </span>
             </Link>

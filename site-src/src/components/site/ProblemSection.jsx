@@ -2,19 +2,19 @@ import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 
 const MANUAL = [
-  { task: "Quote requests sit in a voicemail box", cost: "2–3 days" },
-  { task: "Estimates rebuilt by hand after dinner", cost: "6 hrs / wk" },
-  { task: "Site photos scattered across texts and phones", cost: "unfindable" },
-  { task: "Invoices sent weeks after the crew leaves", cost: "21+ days" },
-  { task: "Follow-ups happen only if you remember", cost: "never" },
+  { task: "New inquiries sit in a voicemail box", cost: "lost" },
+  { task: "The callback happens after the crew goes home", cost: "too late" },
+  { task: "You drive across town to a homeowner with no budget", cost: "half a day" },
+  { task: "Booking the visit takes a week of phone tag", cost: "days" },
+  { task: "Quotes go out and nobody follows up", cost: "silence" },
 ];
 
 const HYPER9 = [
-  { task: "Every inquiry answered, qualified and booked", cost: "under 60 sec" },
-  { task: "Quotes drafted from your own pricing rules", cost: "same day" },
-  { task: "Photos filed to the job, stage and client", cost: "automatic" },
-  { task: "Invoice triggered the moment the job closes", cost: "on close" },
-  { task: "Follow-ups run until the client replies", cost: "always" },
+  { task: "Every call, text and form gets an answer", cost: "goal: 60 sec" },
+  { task: "Homeowners are asked about scope, budget and timing", cost: "up front" },
+  { task: "Poor fits are screened out before you drive", cost: "every time" },
+  { task: "Serious ones pick a time on your calendar", cost: "booked" },
+  { task: "Open quotes get followed up until they reply", cost: "always" },
 ];
 
 function Row({ task, cost, muted }) {
@@ -40,8 +40,8 @@ export default function ProblemSection() {
           <SectionHeading
             index="01"
             label="The bottleneck"
-            title={<>Your best hours go to the office, not the build.</>}
-            intro="You didn't get into hardscape to answer voicemails at 9pm. But the office side is where the money leaks — a missed call, a slow quote, an invoice nobody chased."
+            title={<>The job goes to whoever calls back first.</>}
+            intro="A homeowner wants a new patio. They call you, and you're on a job site. By the time you call back at 7pm, somebody else is already on their calendar."
           />
         </Reveal>
 
@@ -49,7 +49,7 @@ export default function ProblemSection() {
           <div className="p-7 sm:p-10">
             <div className="flex items-center gap-2.5">
               <span className="h-1.5 w-1.5 bg-white/25" aria-hidden="true" />
-              <span className="label-mono">The manual way</span>
+              <span className="label-mono">How jobs get lost</span>
             </div>
             <ul className="mt-7">
               {MANUAL.map((row) => (
@@ -70,7 +70,7 @@ export default function ProblemSection() {
             <div className="relative">
               <div className="flex items-center gap-2.5">
                 <span className="h-1.5 w-1.5 bg-primary shadow-[0_0_10px_#FF1F1F]" aria-hidden="true" />
-                <span className="label-mono text-white/70">The Hyper9 flow</span>
+                <span className="label-mono text-white/70">How they get booked</span>
               </div>
               <ul className="mt-7">
                 {HYPER9.map((row) => (
@@ -83,8 +83,8 @@ export default function ProblemSection() {
 
         <Reveal delay={0.15}>
           <p className="mt-8 max-w-2xl border-l border-primary/60 pl-5 text-sm leading-relaxed text-white/45">
-            Nothing here replaces your judgement or your crew. It removes the admin that eats the hours you
-            should be spending on the next job — or at the dinner table.
+            You still design it, price it and close it. We make sure the right homeowners get to you before
+            somebody else gets to them.
           </p>
         </Reveal>
       </div>

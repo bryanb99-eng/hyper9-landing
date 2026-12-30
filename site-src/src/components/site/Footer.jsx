@@ -8,11 +8,11 @@ export default function Footer() {
         <div>
           <Logo className="footer-brand" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed text-white/50">
-            AI-powered customer acquisition for hardscape contractors. We build the systems that answer the phone, price the job and
-            send the invoice, so you can stay on site.
+            AI-powered customer acquisition for hardscape contractors. We answer your inquiries, find the serious homeowners
+            and book them on your calendar.
           </p>
           <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.24em] text-white/30">
-            Reclaim the foundation of your time
+            Built for growth. Wired for speed.
           </p>
         </div>
 
@@ -20,7 +20,7 @@ export default function Footer() {
           <h3 className="font-mono text-[10px] uppercase tracking-[0.28em] text-white/35">Explore</h3>
           <ul className="mt-5 space-y-3 text-sm text-white/60">
             <li><Link to="/" hash="problem" className="transition-colors hover:text-white">The problem</Link></li>
-            <li><Link to="/" hash="automations" className="transition-colors hover:text-white">Automations</Link></li>
+            <li><Link to="/" hash="automations" className="transition-colors hover:text-white">What we do</Link></li>
             <li><Link to="/" hash="process" className="transition-colors hover:text-white">How it works</Link></li>
             <li><Link to="/" hash="faq" className="transition-colors hover:text-white">FAQ</Link></li>
           </ul>
@@ -29,7 +29,7 @@ export default function Footer() {
         <div>
           <h3 className="font-mono text-[10px] uppercase tracking-[0.28em] text-white/35">Start here</h3>
           <ul className="mt-5 space-y-3 text-sm text-white/60">
-            <li><Link to="/" hash="contact" className="transition-colors hover:text-white">Book a free audit</Link></li>
+            <li><Link to="/" hash="contact" className="transition-colors hover:text-white">Find my missed jobs</Link></li>
             <li><a href="mailto:bryan@hyper9media.com" className="transition-colors hover:text-white">bryan@hyper9media.com</a></li>
             <li><Link to="/terms" className="transition-colors hover:text-white">Terms &amp; Conditions</Link></li>
             <li><Link to="/privacy" className="transition-colors hover:text-white">Privacy Policy</Link></li>
